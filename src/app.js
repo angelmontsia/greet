@@ -1,4 +1,4 @@
 export function greet(name) {
   return `Hola ${name}`;
 }
-console.log(greet("DAW"));
+console.log(greet("Àngel"));
