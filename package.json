@@ -1,9 +1,9 @@
 {
-  "name": "ci-cd-web",
+  "name": "greet",
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "test": "jest --runInBand",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand",
     "build": "cp -r src dist"
   },
   "devDependencies": {
