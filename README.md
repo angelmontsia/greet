@@ -12,5 +12,5 @@ Pensat perquè l’alumnat **entengui i posi en marxa** un flux bàsic de **CI/C
 ```
 Dev → Push/PR → (CI) Lint+Tests+Build → (CD) Deploy → Web en línia
 ```
-
+![CI](https://github.com/angelmontsia/greet/actions/workflows/ci-cd.yml/badge.svg)
 ---
